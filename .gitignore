@@ -1,0 +1,18 @@
+# Build artifacts and intermediate files
+*.o
+*.i
+*.s
+*.out
+*.log
+a.out
+
+# Compiled binaries in day01
+day01/hello
+day01/examples/bits
+day01/examples/light
+day01/examples/light_cpp
+day01/examples/log_c
+day01/examples/memory
+day01/examples/reference
+day01/homework/homework
+day01/homework/homework_b
